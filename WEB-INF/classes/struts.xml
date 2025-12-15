@@ -1,0 +1,22 @@
+<!DOCTYPE struts PUBLIC
+"-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+"http://struts.apache.org/dtds/struts-2.0.dtd">
+
+<struts>
+    <package name="default" extends="struts-default">
+
+	<action name="playLotto" class="Lotto4" method ="confirmNumbers"><!-- name: matches the action in the jsp page form, class: matches your class name, method: matches your method name in java -->
+        <result name="numberok">/confirmNums.jsp</result>
+	    
+    </action>
+	
+	<action name="playAgain" class="Lotto4" method ="checkplayer"><!-- name: matches the action in the jsp page form, class: matches your class name, method: matches your method name -->
+        
+		
+		<result name="playAgain">/index.jsp</result><!-- name: should be the exact same word as the return word/variable in java -->
+		 <result name="dontPlayAgain">/goodbye.jsp</result><!-- name: should be the exact same word as the return word/variable in java -->
+	    
+    </action>
+		
+    </package>
+</struts>
